@@ -1,0 +1,1 @@
+Welcome to the ShiftDrive wiki! These pages will provide more information about the roadmap and design for the game, as well as information on how to play.
