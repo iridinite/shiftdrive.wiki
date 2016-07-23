@@ -1,18 +1,18 @@
 
-###[Helmsman:](Helmsman)
+###[Helmsman](Helmsman)
 
 
-###[Weapons:](Weapons)
+###[Weapons](Weapons)
 
 
-###[Engineering:](Engineering)
+###[Engineering](Engineering)
 
 
-###[Quartermaster:](Quartermaster)
+###[Quartermaster](Quartermaster)
 
 
-###[Intelligence:](Intelligence)
+###[Intelligence](Intelligence)
 
 
-###[Captain:](Captain)
+###[Captain](Captain)
 
