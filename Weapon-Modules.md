@@ -2,7 +2,9 @@ Weapon modules, no matter their origin, have a chance of having special qualitie
 
 Every weapon has a list of statistics. It has a power draw, damage, rate of fire, ammunition consumption, rotation speed, integrity and a damage type. Each of these statistics may vary when encountering a weapon. When encountering a weapon, there is a 50% change that the weapon has variations. Then there is a 25% chance to be positive, 50% to be neutral, and 25% chance to be negative variations. Every weapon can have variations on multiple statistics, some will improve and others will worsen the statistics. A negative variation can have a positive statistic, but contain two negative statistics. While a positive variation can contain one negative and multiple positive statistics. Neutral statistics always have a equal amount of positive and negative statistics. The possible outcomes is listed below:
 
-|appel|peer|banaan|
+|Variation?|Positive/Negative?|How many variations?|
 |-----|----|------|
-|ja   |nee |kaas  |
-|nee  |ja  |kaas  |
+|50% normal   |nee |kaas  |
+|50% variation  |ja  |kaas  |
+|  |  |
+|  |  |
