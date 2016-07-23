@@ -10,6 +10,7 @@ Every weapon has a list of statistics. It has a power draw, damage, rate of fire
 |  |  | 20% 3 positive 2 negative |
 |  |  | 15% 2 positive |
 |  |  | 15% 3 positive 1 negative |
+|  |  | 5% 3 positive |
 |  | 50% neutral | 65% 1 positive 1 negative |
 |  |  | 35% 2 positive 2 negative |
 |  | 25% negative | 25% 1 negative|
