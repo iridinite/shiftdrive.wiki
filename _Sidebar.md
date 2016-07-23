@@ -1,4 +1,3 @@
-Test
-
-###sidebar test head
-[linkyderlinks](consoles)
+*Start
+*Middle
+*Finish
