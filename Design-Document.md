@@ -1,7 +1,8 @@
 This page describes the development goals and architecture of the game. Much of it isn't set in stone, but the idea is that this design document gives the reader a good idea of what the game should be and what gameplay looks like.
 
 ### Core Concept
-ShiftDrive is a networked multiplayer game: several players connect over LAN or Internet. The players control a spaceship together. Each player takes a separate role in the ship. These are:
+ShiftDrive is a networked multiplayer game: several players connect over LAN or Internet. The players control a spaceship together. Each player takes a separate role in the ship. These roles are called  [Consoles](Consoles)
+These are:
 
 * Helmsman: controls flight and operates the Shift Drive. The helm can see a tactical map showing the surroundings of the ship. They can steer and throttle the ship.
 * Weapons: controls the ship’s weapon array. They see a tactical map like Helm's, where they can target other ships and fire upon them.
