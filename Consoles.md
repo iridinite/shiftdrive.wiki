@@ -1,5 +1,5 @@
 
-###Helmsman:
+###[Helmsman](Helmsman):
 controls flight and operates the Shift Drive. The helm can see a tactical map showing the surroundings of the ship. They can steer and throttle the ship.
 
 ###Weapons:
