@@ -4,7 +4,17 @@ Every weapon has a list of statistics. It has a power draw, damage, rate of fire
 
 |Variation?|Positive/Negative?|How many variations?|
 |-----|----|------|
-|50% normal   |nee |kaas  |
-|50% variation  |ja  |kaas  |
-|  |  |
-|  |  |
+|50% normal   | |  |
+|50% variation  |25% positive  | 25% 1 positive |
+|  |  | 20% 2 positive 1 negative |
+|  |  | 20% 3 positive 2 negative |
+|  |  | 15% 2 positive |
+|  |  | 15% 3 positive 1 negative |
+|  | 50% neutral | 65% 1 positive 1 negative |
+|  |  | 35% 2 positive 2 negative |
+|  | 25% negative | 25% 1 negative|
+|  |  | 20% 2 negative 1 positive |
+|  |  | 20% 3 negative 1 positive |
+|  |  | 15% 2 negative |
+|  |  | 15% 3 negative 1 positive |
+|  |  | 5% negative |
