@@ -1,9 +1,14 @@
+### Weapon Types
+
 There are two main weapon types.
 
 **Projectiles** are fired from a weapon and travel towards their target in a straight line. The projectile can miss the target or be intercepted by another physics object. Projectiles cannot hit allies.
 
+**Missiles** are fired from a large weapon and follow the target. The projectile will only miss the target if a set time expires or if the missile hits another physics object or if it is shot.
+
 **Beams** are basically a line between the gun and the target. The damage is instant. The projectile always hits the enemy except when it is intercepted by another physics object. Beams cannot hit allies.
 
+### Damage Types
 
 There are two main damage types.
 
@@ -38,7 +43,7 @@ Every weapon has a list of statistics. It has a power draw, damage, rate of fire
 
 Multiple positive and multiple negative outcomes always effect different parameters. For example, 2 positive and 1 negative can get the result of: damage up, power draw down and accuracy down.
 
-### Weapon Types
+
 
 
 
