@@ -14,7 +14,12 @@ The list of consoles is mentioned below:
 
 
 ### Intelligence
-
+* scan internals/ship layout
+* scan enemy hull(damage), shield(damage)
+* scan enemy weapons
+* receives mission objectives and other notifications
+* the only console that sees mines, scans them to make them visible to helms
+* open shop menu
 
 ### Captain
 
