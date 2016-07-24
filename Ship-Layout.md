@@ -1,6 +1,6 @@
 ### Rooms
 
-Each ship has a layout with rooms and corridors. A room can be damaged and destroyed by enemy fire from the outside and sabotaged from the inside by boarders. This will cause the room functionality to decrease or stop altogether. The rooms and functions are listed below.
+Each ship has a layout with rooms and corridors. A room can be damaged and destroyed by enemy fire from the outside and sabotaged from the inside by boarders. When a room is damaged, the damage is split between the room and the ships hull. This will cause the room functionality to decrease or stop altogether. The rooms and functions are listed below.
 
 ### Reactor
 * converts fuel cells to energy
@@ -49,3 +49,6 @@ Each ship has a layout with rooms and corridors. A room can be damaged and destr
 * enables Intelligence to use the comm feed
 * if destroyed, Intelligence will be unable to use the comm feed
 
+### Corridor
+* is used for the Quartermaster to reach certain rooms
+* all damage to corridors is redirected to the ships hull
