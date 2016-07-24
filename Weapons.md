@@ -1,3 +1,17 @@
+There are two main weapon types.
+
+**Projectiles** are fired from a weapon and travel towards their target in a straight line. The projectile can miss the target or be intercepted by another physics object. Projectiles cannot hit allies.
+
+**Beams** are basically a line between the gun and the target. The damage is instant. The projectile always hits the enemy except when it is intercepted by another physics object. Beams cannot hit allies.
+
+
+There are two main damage types.
+
+**Kinetic** weapons deal less damage to shields and full damage to hull.
+
+**Thermal** weapons deal full damage to shields and less damage to hull.
+
+
 ### Variations
 
 Weapon modules, no matter their origin, have a chance of having special qualities. This is meant to make every journey unique, to let the captain make choices and to let everyone develop their own play style and preferences.
@@ -23,3 +37,8 @@ Every weapon has a list of statistics. It has a power draw, damage, rate of fire
   * 5%: 3 negative
 
 Multiple positive and multiple negative outcomes always effect different parameters. For example, 2 positive and 1 negative can get the result of: damage up, power draw down and accuracy down.
+
+### Weapon Types
+
+
+
