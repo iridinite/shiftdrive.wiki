@@ -2,16 +2,24 @@ ShiftDrive is meant to be played cooperatively. The consoles mentioned below are
 The list of consoles is mentioned below:
 
 ### Helmsman
-
+* movement
+* initiate warp jump
 
 ### Weapons
-
+* targets enemies
+* prepare missiles
+* launch missiles
 
 ### Engineering
-
+* enhance various systems
+* reports damage to quartermaster
+* prepare warp jump
 
 ### Quartermaster
-
+* commands marines and engineers
+* eliminates intruders
+* boards enemy vessels
+* repairs systems
 
 ### Intelligence
 * scan internals/ship layout
@@ -22,4 +30,6 @@ The list of consoles is mentioned below:
 * open shop menu
 
 ### Captain
-
+* bosses everyone around
+* eats the best food
+* sits in the most comfy chair
