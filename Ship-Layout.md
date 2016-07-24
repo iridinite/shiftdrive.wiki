@@ -4,8 +4,8 @@ Each ship has a layout with rooms and corridors. A room can be damaged and destr
 
 ### Reactor
 * converts fuel cells to energy
-* provides power and coolant for the engineer
-* if damaged, the engineer will have less power
+* provides power and coolant for Engineering
+* if damaged, Engineering will have less power
 * if the reactor is destroyed the ship blows up
 
 ### Main engines
@@ -24,7 +24,7 @@ Each ship has a layout with rooms and corridors. A room can be damaged and destr
 * if destroyed, the ship cannot perform a shift drive
 
 ### Shields
-* protects the shield from enemy fire
+* protects the ship from enemy fire
 * if damaged, shield recharge rate is decreased
 * if damaged, max shield is decreased
 * if destroyed, the ships loses it's shields
@@ -41,6 +41,11 @@ Each ship has a layout with rooms and corridors. A room can be damaged and destr
 * if destroyed, the engineers will have an X amount of time to repair the life support, or all crew members die and the ship will lose all functions
 
 ### Sensors
-* if damaged, 
-    Sensors show the locations of objects in the sector, allow the scanning of ships in the sector, and reveal weaknesses in hostile ships. Only present in player ships.
-    Uplink enables communication with other vessels. Only present in player ships.
+* allows Intelligence to use the detail map
+* if damaged, Intelligence detail map will undergo infrequent blackouts
+* if destroyed, Intelligence will lose the ability to use the scans and the detail map
+
+### Uplink
+* enables Intelligence to use the comm feed
+* if destroyed, Intelligence will be unable to use the comm feed
+
