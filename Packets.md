@@ -23,6 +23,6 @@ Below is a listing of all TCP packets and their function.
 |     17|C       |Quar: Order Crew        |byte (crew ID) + byte (x) + byte (y)|
 |     18|C       |Intel: Scan Object      |ushort (object ID)|
 |     19|S       |Intel: Incoming Text    |string (sender) + string (body)|
-|     20|S       |Intel: Shop Info        |TBD|
-|     21|C       |Intel: Send Message     |ushort (object ID) + byte (command)|
-|     22|C       |Intel: Buy Item         |byte (type) + byte (slot)|
+|     20|C       |Intel: Send Message     |TBD|
+|     21|S       |Intel: Shop Info        |TBD|
+|     22|C       |Intel: Buy Item         |TBD|
