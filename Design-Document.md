@@ -1,15 +1,14 @@
 This page describes the development goals and architecture of the game. Much of it isn't set in stone, but the idea is that this design document gives the reader a good idea of what the game should be and what gameplay looks like.
 
 ### Core Concept
-ShiftDrive is a networked multiplayer game: several players connect over LAN or Internet. The players control a spaceship together. Each player takes a separate role in the ship. These roles are called  [Consoles](Consoles)
-These are:
+ShiftDrive is a networked multiplayer game: several players connect over LAN or Internet. The players control a spaceship together. Each player takes a separate role in the ship. These are:
 
-* Helmsman: controls flight and operates the Shift Drive. The helm can see a tactical map showing the surroundings of the ship. They can steer and throttle the ship.
-* Weapons: controls the ship’s weapon array. They see a tactical map like Helm's, where they can target other ships and fire upon them.
-* Engineering: controls power flow. Increasing power to subsystems improves their performance, but there's a very limited power supply to work with, so Engineering has to make choices.
-* Quartermaster: controls crew movements and cargo hold.
-* Intelligence: controls scanners and communications.
-* Captain: instructs all crew; does not interact with the game directly.
+* [Helmsman](Consoles#helmsman): controls flight and operates the Shift Drive. The helm can see a tactical map showing the surroundings of the ship. They can steer and throttle the ship.
+* [Weapons](Consoles#weapons): controls the ship’s weapon array. They see a tactical map like Helm's, where they can target other ships and fire upon them.
+* [Engineering](Consoles#engineering): controls power flow. Increasing power to subsystems improves their performance, but there's a very limited power supply to work with, so Engineering has to make choices.
+* [Quartermaster](Consoles#quartermaster): controls crew movements and cargo hold.
+* [Intelligence](Consoles#intelligence): controls scanners and communications.
+* [Captain](Consoles#captain): instructs all crew; does not interact with the game directly.
 
 The goal of the game is, mainly, to survive. You can defend friendly installations and seek out enemies, upgrade your ship, or follow quests and stories in scripted missions.
 
