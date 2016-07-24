@@ -21,3 +21,5 @@ Every weapon has a list of statistics. It has a power draw, damage, rate of fire
   * 15%: 2 negative
   * 15%: 3 negative, 1 positive
   * 5%: 3 negative
+
+Multiple positive and multiple negative outcomes always effect different parameters. For example, 2 positive and 1 negative can get the result of: damage up, power draw down and accuracy down.
