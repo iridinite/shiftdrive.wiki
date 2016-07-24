@@ -1,6 +1,6 @@
 ### Rooms
 
-Each ship has a layout with rooms and corridors. A room can be damaged and destroyed by enemy fire from the outside and sabotaged from the inside by boarders. When a room is damaged, the damage is split between the room and the ships hull. This will cause the room functionality to decrease or stop altogether. The rooms and functions are listed below.
+Each ship has a layout with rooms and corridors. A room can be damaged and destroyed by enemy fire from the outside and sabotaged from the inside by boarders. When a room is damaged, the damage is split between the room and the ships hull. This will cause the room functionality to decrease or stop altogether. Between 100% and 80%, the rooms function normally. Between 80% and 1%, the rooms decrease in effectiveness in a linear relation, with 100% effectiveness at 80% and 50% effectiveness at 1%. At 0%, the room is destroyed.  The rooms and functions are listed below.
 
 ### Reactor
 * converts fuel cells to energy
@@ -11,7 +11,7 @@ Each ship has a layout with rooms and corridors. A room can be damaged and destr
 ### Main engines
 * only moves the ship forward
 * if damaged, the max speed is decreased
-* if destroyed the ships' speed is decreased dramatically. If the maneuver engines are also destroyed the ship cannot move at all.
+* if destroyed, the ships' speed is decreased dramatically. If the maneuver engines are also destroyed the ship cannot move at all.
 
 ### Maneuver engines
 * only rotates the ship
